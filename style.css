@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #EFE7D4;
+    color: #111;
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 50px;
+    z-index: 1000;
+}
+
+.logo {
+    font-weight: 900;
+    letter-spacing: 2px;
+    font-size: 20px;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(to right, #7BB3C4, #5a9dad);
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+}
+
+.hero-content {
+    max-width: 600px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 56px;
+    font-weight: 900;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: #111;
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+/* CONTAINER */
+.container {
+    margin-top: -80px;
+    padding: 60px;
+    display: grid;
+    gap: 40px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* FORM */
+.input-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.input-group label {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    padding: 0 6px;
+    color: #777;
+    transition: 0.3s;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+    top: -8px;
+    font-size: 12px;
+    color: #7BB3C4;
+}
+
+/* MINISTÉRIO */
+.ministry-list {
+    list-style: none;
+    position: absolute;
+    width: 100%;
+    background: white;
+    border-radius: 10px;
+    margin-top: 5px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    display: none;
+    z-index: 10;
+}
+
+.ministry-list li {
+    padding: 12px;
+    cursor: pointer;
+}
+
+.ministry-list li:hover {
+    background: #7BB3C4;
+    color: white;
+}
+
+/* BOTÕES */
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-add {
+    background: #2ecc71;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.btn-cancel {
+    background: #e74c3c;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 30px;
+}
+
+/* TABELA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.edit {
+    background: #f1c40f;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+.delete {
+    background: #c0392b;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #555;
+}

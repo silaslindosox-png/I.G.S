@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Igreja • Membros</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">IGREJA</div>
+    <ul class="menu">
+        <li>Membros</li>
+        <li>Ministérios</li>
+        <li>Contato</li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Conectando Pessoas.<br>Fortalecendo a Fé.</h1>
+        <p>Gerencie os membros da igreja de forma moderna e organizada.</p>
+        <a href="#form" class="hero-btn">Gerenciar Membros</a>
+    </div>
+</section>
+
+<main class="container">
+
+    <section id="form" class="card form-card">
+        <h2 id="formTitle">Adicionar Membro</h2>
+
+        <input type="hidden" id="editIndex">
+
+        <div class="input-group">
+            <input type="text" id="name" required placeholder=" ">
+            <label>Nome completo</label>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="phone" placeholder=" ">
+            <label>Telefone</label>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="ministry" readonly onclick="toggleMinistry()" placeholder=" ">
+            <label>Ministério</label>
+
+            <ul class="ministry-list" id="ministryList">
+                <li onclick="selectMinistry('Gileade 1')">Gileade 1</li>
+                <li onclick="selectMinistry('Gileade 2')">Gileade 2</li>
+                <li onclick="selectMinistry('Gileade 3')">Gileade 3</li>
+                <li onclick="selectMinistry('Sílo')">Sílo</li>
+            </ul>
+        </div>
+
+        <div class="buttons">
+            <button class="btn-add">Adicionar</button>
+            <button class="btn-cancel" type="button" onclick="cancelEdit()">Cancelar</button>
+        </div>
+    </section>
+
+    <section class="card table-card">
+        <h2>Membros Cadastrados</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Telefone</th>
+                    <th>Ministério</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="memberList"></tbody>
+        </table>
+    </section>
+
+</main>
+
+<footer>
+    © 2026 • I.G.S CREATOR SILAS
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
